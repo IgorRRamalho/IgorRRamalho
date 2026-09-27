@@ -1,5 +1,7 @@
 # 💫 About Me:
-Tenho 21 anos e atuo na área de tecnologia, com experiência no desenvolvimento e manutenção de aplicações web. Possuo forte interesse em desenvolvimento Full Stack, com foco em tecnologias como .NET, React e Next.js. Sou uma pessoa comprometida com aprendizado contínuo, resolução de problemas e evolução técnica, sempre buscando novos desafios que contribuam para meu crescimento profissional e para a entrega de soluções de qualidade.<br><br>
+Tenho 22 anos e atuo como Desenvolvedor de Software Sênior, com experiência no desenvolvimento, manutenção e evolução de aplicações web. Possuo forte atuação em desenvolvimento Full Stack, especialmente com tecnologias como .NET, React e Next.js, participando da construção de soluções robustas, escaláveis e orientadas às necessidades do negócio.
+
+Tenho perfil analítico, foco em resolução de problemas e preocupação com qualidade de código, arquitetura, performance e experiência do usuário. Busco evolução técnica contínua e novos desafios que me permitam contribuir de forma cada vez mais estratégica para produtos e projetos de software.<br><br>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/fy_igor) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/igorrosa-ramalho) 
